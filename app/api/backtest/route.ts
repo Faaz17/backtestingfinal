@@ -20,10 +20,10 @@ type BacktestRequest = {
   config: BacktestConfig
 }
 
-// API credentials
+// API credentials - use environment variables
 const KAGGLE_CONFIG = {
-  username: "djarch123",
-  key: "f8d8fba4fa94fd8ea0e2168e91c40cad"
+  username: process.env.KAGGLE_USERNAME || "demo",
+  key: process.env.KAGGLE_KEY || "demo"
 }
 
 const GROQ_API_KEY = process.env.GROQ_API_KEY
